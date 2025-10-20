@@ -1,2 +1,3 @@
 # mi-primer-repo
-Repositorio de informatica 1 para realizar practicas 
+Repositorio de informatica 1 para realizar practicas
+Mi primera contribucion local.
